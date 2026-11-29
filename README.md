@@ -25,12 +25,12 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 
 | Metric 📌 | Value 🔢 | Status ⚡ |
 | :--- | :---: | :---: |
-| 🐍 **Python Solutions** | `696` | Active 🟢 |
+| 🐍 **Python Solutions** | `698` | Active 🟢 |
 | ☕ **Java Solutions** | `3` | Active 🟢 |
 | 🛢️ **SQL Database Queries** | `25` | Active 🟢 |
 | 📄 **Text Notes & Misc** | `4` | Active 🟢 |
-| 📦 **Total Practice Files** | `728` | Maintained 🚀 |
-| 📅 **Last Updated** | `2026-11-26` | Sync Complete 🔄 |
+| 📦 **Total Practice Files** | `730` | Maintained 🚀 |
+| 📅 **Last Updated** | `2026-11-29` | Sync Complete 🔄 |
 | 📜 **License** | Proprietary | All Rights Reserved 🔒 |
 
 ---
@@ -46,8 +46,8 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 | **400 - 499** | `73` | `██████░░░░░░` |
 | **500 - 999** | `66` | `█████░░░░░░░` |
 | **1000 - 1999** | `69` | `██████░░░░░░` |
-| **2000 - 2999** | `76` | `██████░░░░░░` |
-| **3000 - 3999** | `148` | `████████████` |
+| **2000 - 2999** | `77` | `██████░░░░░░` |
+| **3000 - 3999** | `149` | `████████████` |
 | **Specialized / Themed** | `16` | `█░░░░░░░░░░░` |
 
 ---
@@ -56,6 +56,8 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 
 | Solution File 📄 | Language 💻 | Last Modified ⏱️ |
 | :--- | :---: | :--- |
+| `2000-2999/2076. Process Restricted Friend Requests.py` | 🐍 Python | `2026-11-29 14:30` |
+| `3000-3999/3947. Maximum Number of Items From Sale II.py` | 🐍 Python | `2026-11-29 14:30` |
 | `3000-3999/3360. Stone Removal Game.py` | 🐍 Python | `2026-11-26 22:07` |
 | `3000-3999/3934. Smallest Unique Subarray.py` | 🐍 Python | `2026-11-26 22:07` |
 | `3000-3999/3411. Maximum Subarray With Equal Products.py` | 🐍 Python | `2026-11-26 21:58` |
@@ -74,8 +76,6 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 | `3000-3999/3789. Minimum Cost to Acquire Required Items.py` | 🐍 Python | `2026-11-11 22:15` |
 | `3000-3999/3693. Climbing Stairs II.py` | 🐍 Python | `2026-11-10 20:21` |
 | `1000-1999/1606. Find Servers That Handled Most Number of Requests.py` | 🐍 Python | `2026-11-09 10:58` |
-| `1000-1999/1267. Count Servers that Communicate.py` | 🐍 Python | `2026-11-08 22:21` |
-| `1000-1999/1882. Process Tasks Using Servers.py` | 🐍 Python | `2026-11-07 22:03` |
 
 ---
 
@@ -133,7 +133,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 ## 🗂️ Interactive Solutions Index
 
 <details>
-<summary><b>🐍 Python Solutions (696 Files)</b></summary>
+<summary><b>🐍 Python Solutions (698 Files)</b></summary>
 
 <br>
 
@@ -614,6 +614,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 - `2000-2999/2058. Find the Minimum and Maximum Number of Nodes Between Critical Points.py`
 - `2000-2999/2069. Walking Robot Simulation II.py`
 - `2000-2999/2075. Decode the Slanted Ciphertext.py`
+- `2000-2999/2076. Process Restricted Friend Requests.py`
 - `2000-2999/2078. Two Furthest Houses With Different Colors.py`
 - `2000-2999/2089. Find Target Indices After Sorting Array.py`
 - `2000-2999/2091. Removing Minimum and Maximum From Array.py`
@@ -825,6 +826,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 - `3000-3999/3904. Smallest Stable Index II.py`
 - `3000-3999/3934. Smallest Unique Subarray.py`
 - `3000-3999/3942. Minimum Operations to Sort a Permutation.py`
+- `3000-3999/3947. Maximum Number of Items From Sale II.py`
 - `3000-3999/3963. Create Grid With Exactly One Path.py`
 - `3000-3999/3970. Shortest Path With At Most K Consecutive Identical Characters.py`
 - `Data Stream Processing/Q1. Kth Largest Element in a Stream.py`
