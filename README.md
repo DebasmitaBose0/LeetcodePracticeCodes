@@ -25,12 +25,12 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 
 | Metric 📌 | Value 🔢 | Status ⚡ |
 | :--- | :---: | :---: |
-| 🐍 **Python Solutions** | `698` | Active 🟢 |
+| 🐍 **Python Solutions** | `699` | Active 🟢 |
 | ☕ **Java Solutions** | `3` | Active 🟢 |
 | 🛢️ **SQL Database Queries** | `25` | Active 🟢 |
 | 📄 **Text Notes & Misc** | `4` | Active 🟢 |
-| 📦 **Total Practice Files** | `730` | Maintained 🚀 |
-| 📅 **Last Updated** | `2026-11-29` | Sync Complete 🔄 |
+| 📦 **Total Practice Files** | `731` | Maintained 🚀 |
+| 📅 **Last Updated** | `2026-11-30` | Sync Complete 🔄 |
 | 📜 **License** | Proprietary | All Rights Reserved 🔒 |
 
 ---
@@ -45,7 +45,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 | **300 - 399** | `60` | `█████░░░░░░░` |
 | **400 - 499** | `73` | `██████░░░░░░` |
 | **500 - 999** | `66` | `█████░░░░░░░` |
-| **1000 - 1999** | `69` | `██████░░░░░░` |
+| **1000 - 1999** | `70` | `██████░░░░░░` |
 | **2000 - 2999** | `77` | `██████░░░░░░` |
 | **3000 - 3999** | `149` | `████████████` |
 | **Specialized / Themed** | `16` | `█░░░░░░░░░░░` |
@@ -56,6 +56,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 
 | Solution File 📄 | Language 💻 | Last Modified ⏱️ |
 | :--- | :---: | :--- |
+| `1000-1999/1357. Apply Discount Every n Orders.py` | 🐍 Python | `2026-11-30 16:10` |
 | `2000-2999/2076. Process Restricted Friend Requests.py` | 🐍 Python | `2026-11-29 14:30` |
 | `3000-3999/3947. Maximum Number of Items From Sale II.py` | 🐍 Python | `2026-11-29 14:30` |
 | `3000-3999/3360. Stone Removal Game.py` | 🐍 Python | `2026-11-26 22:07` |
@@ -75,7 +76,6 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 | `3000-3999/3105. Longest Strictly Increasing or Strictly Decreasing Subarray.py` | 🐍 Python | `2026-11-12 21:06` |
 | `3000-3999/3789. Minimum Cost to Acquire Required Items.py` | 🐍 Python | `2026-11-11 22:15` |
 | `3000-3999/3693. Climbing Stairs II.py` | 🐍 Python | `2026-11-10 20:21` |
-| `1000-1999/1606. Find Servers That Handled Most Number of Requests.py` | 🐍 Python | `2026-11-09 10:58` |
 
 ---
 
@@ -133,7 +133,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 ## 🗂️ Interactive Solutions Index
 
 <details>
-<summary><b>🐍 Python Solutions (698 Files)</b></summary>
+<summary><b>🐍 Python Solutions (699 Files)</b></summary>
 
 <br>
 
@@ -560,6 +560,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 - `1000-1999/1344. Angle Between Hands of a Clock.py`
 - `1000-1999/1345. Jump Game IV.py`
 - `1000-1999/1352. Product of the Last K Numbers.py`
+- `1000-1999/1357. Apply Discount Every n Orders.py`
 - `1000-1999/1358. Number of Substrings Containing All Three Characters.py`
 - `1000-1999/1385. Find the Distance Value Between Two Arrays.py`
 - `1000-1999/1386. Cinema Seat Allocation.py`
