@@ -25,12 +25,12 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 
 | Metric 📌 | Value 🔢 | Status ⚡ |
 | :--- | :---: | :---: |
-| 🐍 **Python Solutions** | `699` | Active 🟢 |
+| 🐍 **Python Solutions** | `700` | Active 🟢 |
 | ☕ **Java Solutions** | `3` | Active 🟢 |
 | 🛢️ **SQL Database Queries** | `25` | Active 🟢 |
 | 📄 **Text Notes & Misc** | `4` | Active 🟢 |
-| 📦 **Total Practice Files** | `731` | Maintained 🚀 |
-| 📅 **Last Updated** | `2026-11-30` | Sync Complete 🔄 |
+| 📦 **Total Practice Files** | `732` | Maintained 🚀 |
+| 📅 **Last Updated** | `2026-12-01` | Sync Complete 🔄 |
 | 📜 **License** | Proprietary | All Rights Reserved 🔒 |
 
 ---
@@ -45,7 +45,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 | **300 - 399** | `60` | `█████░░░░░░░` |
 | **400 - 499** | `73` | `██████░░░░░░` |
 | **500 - 999** | `66` | `█████░░░░░░░` |
-| **1000 - 1999** | `70` | `██████░░░░░░` |
+| **1000 - 1999** | `71` | `██████░░░░░░` |
 | **2000 - 2999** | `77` | `██████░░░░░░` |
 | **3000 - 3999** | `149` | `████████████` |
 | **Specialized / Themed** | `16` | `█░░░░░░░░░░░` |
@@ -56,6 +56,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 
 | Solution File 📄 | Language 💻 | Last Modified ⏱️ |
 | :--- | :---: | :--- |
+| `1000-1999/1201. Ugly Number III.py` | 🐍 Python | `2026-12-01 21:10` |
 | `1000-1999/1357. Apply Discount Every n Orders.py` | 🐍 Python | `2026-11-30 16:10` |
 | `2000-2999/2076. Process Restricted Friend Requests.py` | 🐍 Python | `2026-11-29 14:30` |
 | `3000-3999/3947. Maximum Number of Items From Sale II.py` | 🐍 Python | `2026-11-29 14:30` |
@@ -75,7 +76,6 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 | `3000-3999/3420. Count Non-Decreasing Subarrays After K Operations.py` | 🐍 Python | `2026-11-13 21:47` |
 | `3000-3999/3105. Longest Strictly Increasing or Strictly Decreasing Subarray.py` | 🐍 Python | `2026-11-12 21:06` |
 | `3000-3999/3789. Minimum Cost to Acquire Required Items.py` | 🐍 Python | `2026-11-11 22:15` |
-| `3000-3999/3693. Climbing Stairs II.py` | 🐍 Python | `2026-11-10 20:21` |
 
 ---
 
@@ -133,7 +133,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 ## 🗂️ Interactive Solutions Index
 
 <details>
-<summary><b>🐍 Python Solutions (699 Files)</b></summary>
+<summary><b>🐍 Python Solutions (700 Files)</b></summary>
 
 <br>
 
@@ -546,6 +546,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 - `1000-1999/1140. Stone Game II.py`
 - `1000-1999/1189. Maximum Number of Balloons.py`
 - `1000-1999/1190. Reverse Substrings Between Each Pair of Parentheses.py`
+- `1000-1999/1201. Ugly Number III.py`
 - `1000-1999/1254. Number of Closed Islands.py`
 - `1000-1999/1260. Shift 2D Grid.py`
 - `1000-1999/1262. Greatest Sum Divisible by Three.py`
