@@ -25,12 +25,12 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 
 | Metric 📌 | Value 🔢 | Status ⚡ |
 | :--- | :---: | :---: |
-| 🐍 **Python Solutions** | `700` | Active 🟢 |
+| 🐍 **Python Solutions** | `704` | Active 🟢 |
 | ☕ **Java Solutions** | `3` | Active 🟢 |
 | 🛢️ **SQL Database Queries** | `25` | Active 🟢 |
 | 📄 **Text Notes & Misc** | `4` | Active 🟢 |
-| 📦 **Total Practice Files** | `732` | Maintained 🚀 |
-| 📅 **Last Updated** | `2026-12-01` | Sync Complete 🔄 |
+| 📦 **Total Practice Files** | `736` | Maintained 🚀 |
+| 📅 **Last Updated** | `2026-12-04` | Sync Complete 🔄 |
 | 📜 **License** | Proprietary | All Rights Reserved 🔒 |
 
 ---
@@ -45,9 +45,9 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 | **300 - 399** | `60` | `█████░░░░░░░` |
 | **400 - 499** | `73` | `██████░░░░░░` |
 | **500 - 999** | `66` | `█████░░░░░░░` |
-| **1000 - 1999** | `71` | `██████░░░░░░` |
+| **1000 - 1999** | `74` | `██████░░░░░░` |
 | **2000 - 2999** | `77` | `██████░░░░░░` |
-| **3000 - 3999** | `149` | `████████████` |
+| **3000 - 3999** | `150` | `████████████` |
 | **Specialized / Themed** | `16` | `█░░░░░░░░░░░` |
 
 ---
@@ -56,6 +56,10 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 
 | Solution File 📄 | Language 💻 | Last Modified ⏱️ |
 | :--- | :---: | :--- |
+| `1201. Ugly Number III.py` | 🐍 Python | `2026-12-04 22:14` |
+| `3884. First Matching Character From Both Ends.py` | 🐍 Python | `2026-12-04 22:13` |
+| `1203. Sort Items by Groups Respecting Dependencies.py` | 🐍 Python | `2026-12-04 22:09` |
+| `1202. Smallest String With Swaps.py` | 🐍 Python | `2026-12-04 22:09` |
 | `1000-1999/1201. Ugly Number III.py` | 🐍 Python | `2026-12-01 21:10` |
 | `1000-1999/1357. Apply Discount Every n Orders.py` | 🐍 Python | `2026-11-30 16:10` |
 | `2000-2999/2076. Process Restricted Friend Requests.py` | 🐍 Python | `2026-11-29 14:30` |
@@ -74,8 +78,6 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 | `1000-1999/1524. Number of Sub-arrays With Odd Sum.py` | 🐍 Python | `2026-11-15 10:56` |
 | `3000-3999/3364. Minimum Positive Sum Subarray.py` | 🐍 Python | `2026-11-15 10:50` |
 | `3000-3999/3420. Count Non-Decreasing Subarrays After K Operations.py` | 🐍 Python | `2026-11-13 21:47` |
-| `3000-3999/3105. Longest Strictly Increasing or Strictly Decreasing Subarray.py` | 🐍 Python | `2026-11-12 21:06` |
-| `3000-3999/3789. Minimum Cost to Acquire Required Items.py` | 🐍 Python | `2026-11-11 22:15` |
 
 ---
 
