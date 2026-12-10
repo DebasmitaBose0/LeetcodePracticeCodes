@@ -25,12 +25,12 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 
 | Metric 📌 | Value 🔢 | Status ⚡ |
 | :--- | :---: | :---: |
-| 🐍 **Python Solutions** | `708` | Active 🟢 |
+| 🐍 **Python Solutions** | `709` | Active 🟢 |
 | ☕ **Java Solutions** | `3` | Active 🟢 |
 | 🛢️ **SQL Database Queries** | `25` | Active 🟢 |
 | 📄 **Text Notes & Misc** | `4` | Active 🟢 |
-| 📦 **Total Practice Files** | `740` | Maintained 🚀 |
-| 📅 **Last Updated** | `2026-12-09` | Sync Complete 🔄 |
+| 📦 **Total Practice Files** | `741` | Maintained 🚀 |
+| 📅 **Last Updated** | `2026-12-10` | Sync Complete 🔄 |
 | 📜 **License** | Proprietary | All Rights Reserved 🔒 |
 
 ---
@@ -46,7 +46,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 | **400 - 499** | `73` | `██████░░░░░░` |
 | **500 - 999** | `66` | `█████░░░░░░░` |
 | **1000 - 1999** | `73` | `██████░░░░░░` |
-| **2000 - 2999** | `81` | `██████░░░░░░` |
+| **2000 - 2999** | `82` | `███████░░░░░` |
 | **3000 - 3999** | `151` | `████████████` |
 | **Specialized / Themed** | `16` | `█░░░░░░░░░░░` |
 
@@ -56,6 +56,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 
 | Solution File 📄 | Language 💻 | Last Modified ⏱️ |
 | :--- | :---: | :--- |
+| `2000-2999/2295. Replace Elements in an Array.py` | 🐍 Python | `2026-12-10 21:29` |
 | `2000-2999/2301. Match Substring After Replacement.py` | 🐍 Python | `2026-12-09 20:59` |
 | `2000-2999/2256. Minimum Average Difference.py` | 🐍 Python | `2026-12-08 21:25` |
 | `2000-2999/2086. Minimum Number of Food Buckets to Feed the Hamsters.py` | 🐍 Python | `2026-12-07 22:10` |
@@ -75,7 +76,6 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 | `2000-2999/2124. Check if All A's Appears Before All B's.py` | 🐍 Python | `2026-11-23 22:19` |
 | `3000-3999/3331. Find Subtree Sizes After Changes.py` | 🐍 Python | `2026-11-21 19:15` |
 | `3000-3999/3041. Maximize Consecutive Elements in an Array After Modification.py` | 🐍 Python | `2026-11-21 19:15` |
-| `2000-2999/2567. Minimum Score by Changing Two Elements.py` | 🐍 Python | `2026-11-19 21:22` |
 
 ---
 
@@ -133,7 +133,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 ## 🗂️ Interactive Solutions Index
 
 <details>
-<summary><b>🐍 Python Solutions (708 Files)</b></summary>
+<summary><b>🐍 Python Solutions (709 Files)</b></summary>
 
 <br>
 
@@ -644,6 +644,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 - `2000-2999/2257. Count Unguarded Cells in the Grid.py`
 - `2000-2999/2265. Count Nodes Equal to Average of Subtree.py`
 - `2000-2999/2267. Check if There Is a Valid Parentheses String Path.py`
+- `2000-2999/2295. Replace Elements in an Array.py`
 - `2000-2999/2301. Match Substring After Replacement.py`
 - `2000-2999/2333. Minimum Sum of Squared Difference.py`
 - `2000-2999/2409. Count Days Spent Together.py`
