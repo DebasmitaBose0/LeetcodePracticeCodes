@@ -25,12 +25,12 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 
 | Metric 📌 | Value 🔢 | Status ⚡ |
 | :--- | :---: | :---: |
-| 🐍 **Python Solutions** | `709` | Active 🟢 |
+| 🐍 **Python Solutions** | `710` | Active 🟢 |
 | ☕ **Java Solutions** | `3` | Active 🟢 |
 | 🛢️ **SQL Database Queries** | `25` | Active 🟢 |
 | 📄 **Text Notes & Misc** | `4` | Active 🟢 |
-| 📦 **Total Practice Files** | `741` | Maintained 🚀 |
-| 📅 **Last Updated** | `2026-12-10` | Sync Complete 🔄 |
+| 📦 **Total Practice Files** | `742` | Maintained 🚀 |
+| 📅 **Last Updated** | `2026-12-11` | Sync Complete 🔄 |
 | 📜 **License** | Proprietary | All Rights Reserved 🔒 |
 
 ---
@@ -46,8 +46,8 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 | **400 - 499** | `73` | `██████░░░░░░` |
 | **500 - 999** | `66` | `█████░░░░░░░` |
 | **1000 - 1999** | `73` | `██████░░░░░░` |
-| **2000 - 2999** | `82` | `███████░░░░░` |
-| **3000 - 3999** | `151` | `████████████` |
+| **2000 - 2999** | `82` | `██████░░░░░░` |
+| **3000 - 3999** | `152` | `████████████` |
 | **Specialized / Themed** | `16` | `█░░░░░░░░░░░` |
 
 ---
@@ -56,6 +56,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 
 | Solution File 📄 | Language 💻 | Last Modified ⏱️ |
 | :--- | :---: | :--- |
+| `3000-3999/3983. Subsequence After One Replacement.py` | 🐍 Python | `2026-12-11 20:55` |
 | `2000-2999/2295. Replace Elements in an Array.py` | 🐍 Python | `2026-12-10 21:29` |
 | `2000-2999/2301. Match Substring After Replacement.py` | 🐍 Python | `2026-12-09 20:59` |
 | `2000-2999/2256. Minimum Average Difference.py` | 🐍 Python | `2026-12-08 21:25` |
@@ -75,7 +76,6 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 | `1000-1999/1352. Product of the Last K Numbers.py` | 🐍 Python | `2026-11-26 21:58` |
 | `2000-2999/2124. Check if All A's Appears Before All B's.py` | 🐍 Python | `2026-11-23 22:19` |
 | `3000-3999/3331. Find Subtree Sizes After Changes.py` | 🐍 Python | `2026-11-21 19:15` |
-| `3000-3999/3041. Maximize Consecutive Elements in an Array After Modification.py` | 🐍 Python | `2026-11-21 19:15` |
 
 ---
 
@@ -133,7 +133,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 ## 🗂️ Interactive Solutions Index
 
 <details>
-<summary><b>🐍 Python Solutions (709 Files)</b></summary>
+<summary><b>🐍 Python Solutions (710 Files)</b></summary>
 
 <br>
 
@@ -840,6 +840,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 - `3000-3999/3947. Maximum Number of Items From Sale II.py`
 - `3000-3999/3963. Create Grid With Exactly One Path.py`
 - `3000-3999/3970. Shortest Path With At Most K Consecutive Identical Characters.py`
+- `3000-3999/3983. Subsequence After One Replacement.py`
 - `Data Stream Processing/Q1. Kth Largest Element in a Stream.py`
 - `Comprehensive Data Operation Simulation Station/Q1. Range Module.py`
 - `Comprehensive Data Operation Simulation Station/Q2. Range Frequency Queries.py`
