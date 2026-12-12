@@ -25,12 +25,12 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 
 | Metric 📌 | Value 🔢 | Status ⚡ |
 | :--- | :---: | :---: |
-| 🐍 **Python Solutions** | `710` | Active 🟢 |
+| 🐍 **Python Solutions** | `711` | Active 🟢 |
 | ☕ **Java Solutions** | `3` | Active 🟢 |
 | 🛢️ **SQL Database Queries** | `25` | Active 🟢 |
 | 📄 **Text Notes & Misc** | `4` | Active 🟢 |
-| 📦 **Total Practice Files** | `742` | Maintained 🚀 |
-| 📅 **Last Updated** | `2026-12-11` | Sync Complete 🔄 |
+| 📦 **Total Practice Files** | `743` | Maintained 🚀 |
+| 📅 **Last Updated** | `2026-12-12` | Sync Complete 🔄 |
 | 📜 **License** | Proprietary | All Rights Reserved 🔒 |
 
 ---
@@ -47,7 +47,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 | **500 - 999** | `66` | `█████░░░░░░░` |
 | **1000 - 1999** | `73` | `██████░░░░░░` |
 | **2000 - 2999** | `82` | `██████░░░░░░` |
-| **3000 - 3999** | `152` | `████████████` |
+| **3000 - 3999** | `153` | `████████████` |
 | **Specialized / Themed** | `16` | `█░░░░░░░░░░░` |
 
 ---
@@ -56,6 +56,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 
 | Solution File 📄 | Language 💻 | Last Modified ⏱️ |
 | :--- | :---: | :--- |
+| `3000-3999/3732. Maximum Product of Three Elements After One Replacement.py` | 🐍 Python | `2026-12-12 22:05` |
 | `3000-3999/3983. Subsequence After One Replacement.py` | 🐍 Python | `2026-12-11 20:55` |
 | `2000-2999/2295. Replace Elements in an Array.py` | 🐍 Python | `2026-12-10 21:29` |
 | `2000-2999/2301. Match Substring After Replacement.py` | 🐍 Python | `2026-12-09 20:59` |
@@ -75,7 +76,6 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 | `3000-3999/3411. Maximum Subarray With Equal Products.py` | 🐍 Python | `2026-11-26 21:58` |
 | `1000-1999/1352. Product of the Last K Numbers.py` | 🐍 Python | `2026-11-26 21:58` |
 | `2000-2999/2124. Check if All A's Appears Before All B's.py` | 🐍 Python | `2026-11-23 22:19` |
-| `3000-3999/3331. Find Subtree Sizes After Changes.py` | 🐍 Python | `2026-11-21 19:15` |
 
 ---
 
@@ -133,7 +133,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 ## 🗂️ Interactive Solutions Index
 
 <details>
-<summary><b>🐍 Python Solutions (710 Files)</b></summary>
+<summary><b>🐍 Python Solutions (711 Files)</b></summary>
 
 <br>
 
@@ -796,6 +796,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 - `3000-3999/3720. Lexicographically Smallest Permutation Greater Than Target.py`
 - `3000-3999/3723. Maximize Sum of Squares of Digits.py`
 - `3000-3999/3727. Maximum Alternating Sum of Squares.py`
+- `3000-3999/3732. Maximum Product of Three Elements After One Replacement.py`
 - `3000-3999/3734. Lexicographically Smallest Palindromic Permutation Greater Than Target.py`
 - `3000-3999/3737. Count Subarrays With Majority Element I.py`
 - `3000-3999/3739. Count Subarrays With Majority Element II.py`
