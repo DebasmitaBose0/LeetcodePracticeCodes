@@ -25,12 +25,12 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 
 | Metric 📌 | Value 🔢 | Status ⚡ |
 | :--- | :---: | :---: |
-| 🐍 **Python Solutions** | `714` | Active 🟢 |
+| 🐍 **Python Solutions** | `715` | Active 🟢 |
 | ☕ **Java Solutions** | `3` | Active 🟢 |
 | 🛢️ **SQL Database Queries** | `25` | Active 🟢 |
 | 📄 **Text Notes & Misc** | `4` | Active 🟢 |
-| 📦 **Total Practice Files** | `746` | Maintained 🚀 |
-| 📅 **Last Updated** | `2026-12-15` | Sync Complete 🔄 |
+| 📦 **Total Practice Files** | `747` | Maintained 🚀 |
+| 📅 **Last Updated** | `2026-12-16` | Sync Complete 🔄 |
 | 📜 **License** | Proprietary | All Rights Reserved 🔒 |
 
 ---
@@ -39,15 +39,15 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 
 | Problem Range 🔢 | Solutions Solved 🧮 | Distribution Visual 📊 |
 | :--- | :---: | :--- |
-| **1 - 99** | `83` | `███████░░░░░` |
+| **1 - 99** | `83` | `██████░░░░░░` |
 | **100 - 199** | `79` | `██████░░░░░░` |
 | **200 - 299** | `58` | `█████░░░░░░░` |
 | **300 - 399** | `60` | `█████░░░░░░░` |
 | **400 - 499** | `73` | `██████░░░░░░` |
 | **500 - 999** | `66` | `█████░░░░░░░` |
 | **1000 - 1999** | `75` | `██████░░░░░░` |
-| **2000 - 2999** | `83` | `███████░░░░░` |
-| **3000 - 3999** | `153` | `████████████` |
+| **2000 - 2999** | `83` | `██████░░░░░░` |
+| **3000 - 3999** | `154` | `████████████` |
 | **Specialized / Themed** | `16` | `█░░░░░░░░░░░` |
 
 ---
@@ -56,6 +56,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 
 | Solution File 📄 | Language 💻 | Last Modified ⏱️ |
 | :--- | :---: | :--- |
+| `3000-3999/3738. Longest Non-Decreasing Subarray After Replacing at Most One Element.py` | 🐍 Python | `2026-12-16 23:51` |
 | `1000-1999/1992. Find All Groups of Farmland.py` | 🐍 Python | `2026-12-15 22:09` |
 | `2000-2999/2088. Count Fertile Pyramids in a Land.py` | 🐍 Python | `2026-12-14 21:03` |
 | `1000-1999/1844. Replace All Digits with Characters.py` | 🐍 Python | `2026-12-13 22:23` |
@@ -75,7 +76,6 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 | `2000-2999/2076. Process Restricted Friend Requests.py` | 🐍 Python | `2026-11-29 14:30` |
 | `3000-3999/3947. Maximum Number of Items From Sale II.py` | 🐍 Python | `2026-11-29 14:30` |
 | `3000-3999/3360. Stone Removal Game.py` | 🐍 Python | `2026-11-26 22:07` |
-| `3000-3999/3934. Smallest Unique Subarray.py` | 🐍 Python | `2026-11-26 22:07` |
 
 ---
 
@@ -133,7 +133,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 ## 🗂️ Interactive Solutions Index
 
 <details>
-<summary><b>🐍 Python Solutions (714 Files)</b></summary>
+<summary><b>🐍 Python Solutions (715 Files)</b></summary>
 
 <br>
 
@@ -802,6 +802,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 - `3000-3999/3732. Maximum Product of Three Elements After One Replacement.py`
 - `3000-3999/3734. Lexicographically Smallest Palindromic Permutation Greater Than Target.py`
 - `3000-3999/3737. Count Subarrays With Majority Element I.py`
+- `3000-3999/3738. Longest Non-Decreasing Subarray After Replacing at Most One Element.py`
 - `3000-3999/3739. Count Subarrays With Majority Element II.py`
 - `3000-3999/3740. Minimum Distance Between Three Equal Elements I.py`
 - `3000-3999/3741. Minimum Distance Between Three Equal Elements II.py`
