@@ -25,12 +25,12 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 
 | Metric 📌 | Value 🔢 | Status ⚡ |
 | :--- | :---: | :---: |
-| 🐍 **Python Solutions** | `715` | Active 🟢 |
+| 🐍 **Python Solutions** | `716` | Active 🟢 |
 | ☕ **Java Solutions** | `3` | Active 🟢 |
 | 🛢️ **SQL Database Queries** | `25` | Active 🟢 |
 | 📄 **Text Notes & Misc** | `4` | Active 🟢 |
-| 📦 **Total Practice Files** | `747` | Maintained 🚀 |
-| 📅 **Last Updated** | `2026-12-16` | Sync Complete 🔄 |
+| 📦 **Total Practice Files** | `748` | Maintained 🚀 |
+| 📅 **Last Updated** | `2026-12-17` | Sync Complete 🔄 |
 | 📜 **License** | Proprietary | All Rights Reserved 🔒 |
 
 ---
@@ -41,13 +41,13 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 | :--- | :---: | :--- |
 | **1 - 99** | `83` | `██████░░░░░░` |
 | **100 - 199** | `79` | `██████░░░░░░` |
-| **200 - 299** | `58` | `█████░░░░░░░` |
+| **200 - 299** | `58` | `████░░░░░░░░` |
 | **300 - 399** | `60` | `█████░░░░░░░` |
 | **400 - 499** | `73` | `██████░░░░░░` |
 | **500 - 999** | `66` | `█████░░░░░░░` |
 | **1000 - 1999** | `75` | `██████░░░░░░` |
 | **2000 - 2999** | `83` | `██████░░░░░░` |
-| **3000 - 3999** | `154` | `████████████` |
+| **3000 - 3999** | `155` | `████████████` |
 | **Specialized / Themed** | `16` | `█░░░░░░░░░░░` |
 
 ---
@@ -56,6 +56,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 
 | Solution File 📄 | Language 💻 | Last Modified ⏱️ |
 | :--- | :---: | :--- |
+| `3000-3999/3872. Longest Arithmetic Sequence After Changing At Most One Element.py` | 🐍 Python | `2026-12-17 14:57` |
 | `3000-3999/3738. Longest Non-Decreasing Subarray After Replacing at Most One Element.py` | 🐍 Python | `2026-12-16 23:51` |
 | `1000-1999/1992. Find All Groups of Farmland.py` | 🐍 Python | `2026-12-15 22:09` |
 | `2000-2999/2088. Count Fertile Pyramids in a Land.py` | 🐍 Python | `2026-12-14 21:03` |
@@ -75,7 +76,6 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 | `1000-1999/1357. Apply Discount Every n Orders.py` | 🐍 Python | `2026-11-30 16:10` |
 | `2000-2999/2076. Process Restricted Friend Requests.py` | 🐍 Python | `2026-11-29 14:30` |
 | `3000-3999/3947. Maximum Number of Items From Sale II.py` | 🐍 Python | `2026-11-29 14:30` |
-| `3000-3999/3360. Stone Removal Game.py` | 🐍 Python | `2026-11-26 22:07` |
 
 ---
 
@@ -133,7 +133,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 ## 🗂️ Interactive Solutions Index
 
 <details>
-<summary><b>🐍 Python Solutions (715 Files)</b></summary>
+<summary><b>🐍 Python Solutions (716 Files)</b></summary>
 
 <br>
 
@@ -833,6 +833,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 - `3000-3999/3863. Minimum Operations to Sort a String.py`
 - `3000-3999/3870. Count Commas in Range.py`
 - `3000-3999/3871. Count Commas in Range II.py`
+- `3000-3999/3872. Longest Arithmetic Sequence After Changing At Most One Element.py`
 - `3000-3999/3875. Construct Uniform Parity Array I.py`
 - `3000-3999/3876. Construct Uniform Parity Array II.py`
 - `3000-3999/3882. Minimum XOR Path in a Grid.py`
