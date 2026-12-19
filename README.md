@@ -25,12 +25,12 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 
 | Metric 📌 | Value 🔢 | Status ⚡ |
 | :--- | :---: | :---: |
-| 🐍 **Python Solutions** | `717` | Active 🟢 |
+| 🐍 **Python Solutions** | `718` | Active 🟢 |
 | ☕ **Java Solutions** | `3` | Active 🟢 |
 | 🛢️ **SQL Database Queries** | `25` | Active 🟢 |
 | 📄 **Text Notes & Misc** | `4` | Active 🟢 |
-| 📦 **Total Practice Files** | `749` | Maintained 🚀 |
-| 📅 **Last Updated** | `2026-12-18` | Sync Complete 🔄 |
+| 📦 **Total Practice Files** | `750` | Maintained 🚀 |
+| 📅 **Last Updated** | `2026-12-19` | Sync Complete 🔄 |
 | 📜 **License** | Proprietary | All Rights Reserved 🔒 |
 
 ---
@@ -45,7 +45,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 | **300 - 399** | `60` | `█████░░░░░░░` |
 | **400 - 499** | `73` | `██████░░░░░░` |
 | **500 - 999** | `66` | `█████░░░░░░░` |
-| **1000 - 1999** | `75` | `██████░░░░░░` |
+| **1000 - 1999** | `76` | `██████░░░░░░` |
 | **2000 - 2999** | `83` | `██████░░░░░░` |
 | **3000 - 3999** | `156` | `████████████` |
 | **Specialized / Themed** | `16` | `█░░░░░░░░░░░` |
@@ -56,6 +56,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 
 | Solution File 📄 | Language 💻 | Last Modified ⏱️ |
 | :--- | :---: | :--- |
+| `1000-1999/1961. Check If String Is a Prefix of Array.py` | 🐍 Python | `2026-12-19 20:18` |
 | `3000-3999/3500. Minimum Cost to Divide Array Into Subarrays.py` | 🐍 Python | `2026-12-18 22:43` |
 | `3000-3999/3872. Longest Arithmetic Sequence After Changing At Most One Element.py` | 🐍 Python | `2026-12-17 15:01` |
 | `3000-3999/3738. Longest Non-Decreasing Subarray After Replacing at Most One Element.py` | 🐍 Python | `2026-12-16 23:51` |
@@ -75,7 +76,6 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 | `1000-1999/1202. Smallest String With Swaps.py` | 🐍 Python | `2026-12-04 22:09` |
 | `1000-1999/1201. Ugly Number III.py` | 🐍 Python | `2026-12-01 21:10` |
 | `1000-1999/1357. Apply Discount Every n Orders.py` | 🐍 Python | `2026-11-30 16:10` |
-| `2000-2999/2076. Process Restricted Friend Requests.py` | 🐍 Python | `2026-11-29 14:30` |
 
 ---
 
@@ -133,7 +133,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 ## 🗂️ Interactive Solutions Index
 
 <details>
-<summary><b>🐍 Python Solutions (717 Files)</b></summary>
+<summary><b>🐍 Python Solutions (718 Files)</b></summary>
 
 <br>
 
@@ -609,6 +609,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 - `1000-1999/1925. Count Square Sum Triples.py`
 - `1000-1999/1927. Sum Game.py`
 - `1000-1999/1930. Unique Length-3 Palindromic Subsequences.py`
+- `1000-1999/1961. Check If String Is a Prefix of Array.py`
 - `1000-1999/1967. Number of Strings That Appear as Substrings in Word.py`
 - `1000-1999/1979. Find Greatest Common Divisor of Array.py`
 - `1000-1999/1992. Find All Groups of Farmland.py`
