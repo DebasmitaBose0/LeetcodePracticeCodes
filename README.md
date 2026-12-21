@@ -25,12 +25,12 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 
 | Metric 📌 | Value 🔢 | Status ⚡ |
 | :--- | :---: | :---: |
-| 🐍 **Python Solutions** | `719` | Active 🟢 |
+| 🐍 **Python Solutions** | `720` | Active 🟢 |
 | ☕ **Java Solutions** | `3` | Active 🟢 |
 | 🛢️ **SQL Database Queries** | `25` | Active 🟢 |
 | 📄 **Text Notes & Misc** | `4` | Active 🟢 |
-| 📦 **Total Practice Files** | `751` | Maintained 🚀 |
-| 📅 **Last Updated** | `2026-12-20` | Sync Complete 🔄 |
+| 📦 **Total Practice Files** | `752` | Maintained 🚀 |
+| 📅 **Last Updated** | `2026-12-21` | Sync Complete 🔄 |
 | 📜 **License** | Proprietary | All Rights Reserved 🔒 |
 
 ---
@@ -46,7 +46,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 | **400 - 499** | `73` | `██████░░░░░░` |
 | **500 - 999** | `66` | `█████░░░░░░░` |
 | **1000 - 1999** | `76` | `██████░░░░░░` |
-| **2000 - 2999** | `84` | `██████░░░░░░` |
+| **2000 - 2999** | `85` | `███████░░░░░` |
 | **3000 - 3999** | `156` | `████████████` |
 | **Specialized / Themed** | `16` | `█░░░░░░░░░░░` |
 
@@ -56,6 +56,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 
 | Solution File 📄 | Language 💻 | Last Modified ⏱️ |
 | :--- | :---: | :--- |
+| `2000-2999/2060. Check if an Original String Exists Given Two Encoded Strings.py` | 🐍 Python | `2026-12-21 22:11` |
 | `2000-2999/2104. Sum of Subarray Ranges.py` | 🐍 Python | `2026-12-20 22:05` |
 | `1000-1999/1961. Check If String Is a Prefix of Array.py` | 🐍 Python | `2026-12-19 20:18` |
 | `3000-3999/3500. Minimum Cost to Divide Array Into Subarrays.py` | 🐍 Python | `2026-12-18 22:43` |
@@ -75,7 +76,6 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 | `3000-3999/3884. First Matching Character From Both Ends.py` | 🐍 Python | `2026-12-04 22:13` |
 | `1000-1999/1203. Sort Items by Groups Respecting Dependencies.py` | 🐍 Python | `2026-12-04 22:09` |
 | `1000-1999/1202. Smallest String With Swaps.py` | 🐍 Python | `2026-12-04 22:09` |
-| `1000-1999/1201. Ugly Number III.py` | 🐍 Python | `2026-12-01 21:10` |
 
 ---
 
@@ -133,7 +133,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 ## 🗂️ Interactive Solutions Index
 
 <details>
-<summary><b>🐍 Python Solutions (719 Files)</b></summary>
+<summary><b>🐍 Python Solutions (720 Files)</b></summary>
 
 <br>
 
@@ -619,6 +619,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 - `2000-2999/2048. Next Greater Numerically Balanced Number.py`
 - `2000-2999/2054. Two Best Non-Overlapping Events.py`
 - `2000-2999/2058. Find the Minimum and Maximum Number of Nodes Between Critical Points.py`
+- `2000-2999/2060. Check if an Original String Exists Given Two Encoded Strings.py`
 - `2000-2999/2069. Walking Robot Simulation II.py`
 - `2000-2999/2075. Decode the Slanted Ciphertext.py`
 - `2000-2999/2076. Process Restricted Friend Requests.py`
