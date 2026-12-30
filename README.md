@@ -25,12 +25,12 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 
 | Metric 📌 | Value 🔢 | Status ⚡ |
 | :--- | :---: | :---: |
-| 🐍 **Python Solutions** | `724` | Active 🟢 |
+| 🐍 **Python Solutions** | `728` | Active 🟢 |
 | ☕ **Java Solutions** | `3` | Active 🟢 |
 | 🛢️ **SQL Database Queries** | `25` | Active 🟢 |
 | 📄 **Text Notes & Misc** | `4` | Active 🟢 |
-| 📦 **Total Practice Files** | `756` | Maintained 🚀 |
-| 📅 **Last Updated** | `2026-12-26` | Sync Complete 🔄 |
+| 📦 **Total Practice Files** | `760` | Maintained 🚀 |
+| 📅 **Last Updated** | `2026-12-30` | Sync Complete 🔄 |
 | 📜 **License** | Proprietary | All Rights Reserved 🔒 |
 
 ---
@@ -42,12 +42,12 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 | **1 - 99** | `83` | `██████░░░░░░` |
 | **100 - 199** | `79` | `██████░░░░░░` |
 | **200 - 299** | `58` | `████░░░░░░░░` |
-| **300 - 399** | `60` | `█████░░░░░░░` |
-| **400 - 499** | `73` | `██████░░░░░░` |
+| **300 - 399** | `60` | `████░░░░░░░░` |
+| **400 - 499** | `73` | `█████░░░░░░░` |
 | **500 - 999** | `67` | `█████░░░░░░░` |
 | **1000 - 1999** | `76` | `██████░░░░░░` |
-| **2000 - 2999** | `86` | `███████░░░░░` |
-| **3000 - 3999** | `158` | `████████████` |
+| **2000 - 2999** | `87` | `██████░░░░░░` |
+| **3000 - 3999** | `161` | `████████████` |
 | **Specialized / Themed** | `16` | `█░░░░░░░░░░░` |
 
 ---
@@ -56,6 +56,10 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 
 | Solution File 📄 | Language 💻 | Last Modified ⏱️ |
 | :--- | :---: | :--- |
+| `2000-2999/2053. Kth Distinct String in an Array.py` | 🐍 Python | `2026-12-30 10:56` |
+| `3000-3999/3530. Maximum Profit from Valid Topological Order in DAG.py` | 🐍 Python | `2026-12-30 10:55` |
+| `3000-3999/3964. Minimum Lights to Illuminate a Road.py` | 🐍 Python | `2026-12-30 10:55` |
+| `3000-3999/3894. Traffic Signal Color.py` | 🐍 Python | `2026-12-30 10:54` |
 | `3000-3999/3842. Toggle Light Bulbs.py` | 🐍 Python | `2026-12-26 20:05` |
 | `500-999/672. Bulb Switcher II.py` | 🐍 Python | `2026-12-25 21:24` |
 | `300-399/319. Bulb Switcher.py` | 🐍 Python | `2026-12-24 21:18` |
@@ -72,10 +76,6 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 | `1000-1999/1844. Replace All Digits with Characters.py` | 🐍 Python | `2026-12-13 22:23` |
 | `3000-3999/3732. Maximum Product of Three Elements After One Replacement.py` | 🐍 Python | `2026-12-12 22:05` |
 | `3000-3999/3983. Subsequence After One Replacement.py` | 🐍 Python | `2026-12-11 20:55` |
-| `2000-2999/2295. Replace Elements in an Array.py` | 🐍 Python | `2026-12-10 21:29` |
-| `2000-2999/2301. Match Substring After Replacement.py` | 🐍 Python | `2026-12-09 20:59` |
-| `2000-2999/2256. Minimum Average Difference.py` | 🐍 Python | `2026-12-08 21:25` |
-| `2000-2999/2086. Minimum Number of Food Buckets to Feed the Hamsters.py` | 🐍 Python | `2026-12-07 22:10` |
 
 ---
 
@@ -133,7 +133,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 ## 🗂️ Interactive Solutions Index
 
 <details>
-<summary><b>🐍 Python Solutions (724 Files)</b></summary>
+<summary><b>🐍 Python Solutions (728 Files)</b></summary>
 
 <br>
 
@@ -618,6 +618,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 - `2000-2999/2033. Minimum Operations to Make a Uni-Value Grid.py`
 - `2000-2999/2043. Simple Bank System.py`
 - `2000-2999/2048. Next Greater Numerically Balanced Number.py`
+- `2000-2999/2053. Kth Distinct String in an Array.py`
 - `2000-2999/2054. Two Best Non-Overlapping Events.py`
 - `2000-2999/2058. Find the Minimum and Maximum Number of Nodes Between Critical Points.py`
 - `2000-2999/2060. Check if an Original String Exists Given Two Encoded Strings.py`
@@ -757,6 +758,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 - `3000-3999/3518. Smallest Palindromic Rearrangement II.py`
 - `3000-3999/3524. Find X Value of Array I.py`
 - `3000-3999/3525. Find X Value of Array II.py`
+- `3000-3999/3530. Maximum Profit from Valid Topological Order in DAG.py`
 - `3000-3999/3531. Count Covered Buildings.py`
 - `3000-3999/3532. Path Existence Queries in a Graph I.py`
 - `3000-3999/3534. Path Existence Queries in a Graph II.py`
@@ -847,12 +849,14 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 - `3000-3999/3882. Minimum XOR Path in a Grid.py`
 - `3000-3999/3884. First Matching Character From Both Ends.py`
 - `3000-3999/3886. Sum of Sortable Integers.py`
+- `3000-3999/3894. Traffic Signal Color.py`
 - `3000-3999/3903. Smallest Stable Index I.py`
 - `3000-3999/3904. Smallest Stable Index II.py`
 - `3000-3999/3934. Smallest Unique Subarray.py`
 - `3000-3999/3942. Minimum Operations to Sort a Permutation.py`
 - `3000-3999/3947. Maximum Number of Items From Sale II.py`
 - `3000-3999/3963. Create Grid With Exactly One Path.py`
+- `3000-3999/3964. Minimum Lights to Illuminate a Road.py`
 - `3000-3999/3970. Shortest Path With At Most K Consecutive Identical Characters.py`
 - `3000-3999/3983. Subsequence After One Replacement.py`
 - `Data Stream Processing/Q1. Kth Largest Element in a Stream.py`
