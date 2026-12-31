@@ -25,12 +25,12 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 
 | Metric 📌 | Value 🔢 | Status ⚡ |
 | :--- | :---: | :---: |
-| 🐍 **Python Solutions** | `728` | Active 🟢 |
+| 🐍 **Python Solutions** | `729` | Active 🟢 |
 | ☕ **Java Solutions** | `3` | Active 🟢 |
 | 🛢️ **SQL Database Queries** | `25` | Active 🟢 |
 | 📄 **Text Notes & Misc** | `4` | Active 🟢 |
-| 📦 **Total Practice Files** | `760` | Maintained 🚀 |
-| 📅 **Last Updated** | `2026-12-30` | Sync Complete 🔄 |
+| 📦 **Total Practice Files** | `761` | Maintained 🚀 |
+| 📅 **Last Updated** | `2026-12-31` | Sync Complete 🔄 |
 | 📜 **License** | Proprietary | All Rights Reserved 🔒 |
 
 ---
@@ -45,7 +45,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 | **300 - 399** | `60` | `████░░░░░░░░` |
 | **400 - 499** | `73` | `█████░░░░░░░` |
 | **500 - 999** | `67` | `█████░░░░░░░` |
-| **1000 - 1999** | `76` | `██████░░░░░░` |
+| **1000 - 1999** | `77` | `██████░░░░░░` |
 | **2000 - 2999** | `87` | `██████░░░░░░` |
 | **3000 - 3999** | `161` | `████████████` |
 | **Specialized / Themed** | `16` | `█░░░░░░░░░░░` |
@@ -56,6 +56,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 
 | Solution File 📄 | Language 💻 | Last Modified ⏱️ |
 | :--- | :---: | :--- |
+| `1000-1999/1791. Find Center of Star Graph.py` | 🐍 Python | `2026-12-31 13:03` |
 | `2000-2999/2053. Kth Distinct String in an Array.py` | 🐍 Python | `2026-12-30 10:56` |
 | `3000-3999/3530. Maximum Profit from Valid Topological Order in DAG.py` | 🐍 Python | `2026-12-30 10:55` |
 | `3000-3999/3964. Minimum Lights to Illuminate a Road.py` | 🐍 Python | `2026-12-30 10:55` |
@@ -75,7 +76,6 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 | `2000-2999/2088. Count Fertile Pyramids in a Land.py` | 🐍 Python | `2026-12-14 21:03` |
 | `1000-1999/1844. Replace All Digits with Characters.py` | 🐍 Python | `2026-12-13 22:23` |
 | `3000-3999/3732. Maximum Product of Three Elements After One Replacement.py` | 🐍 Python | `2026-12-12 22:05` |
-| `3000-3999/3983. Subsequence After One Replacement.py` | 🐍 Python | `2026-12-11 20:55` |
 
 ---
 
@@ -133,7 +133,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 ## 🗂️ Interactive Solutions Index
 
 <details>
-<summary><b>🐍 Python Solutions (728 Files)</b></summary>
+<summary><b>🐍 Python Solutions (729 Files)</b></summary>
 
 <br>
 
@@ -594,6 +594,7 @@ Welcome to **LeetCode Practice Codes**! This repository serves as a personal arc
 - `1000-1999/1722. Minimize Hamming Distance After Swap Operations.py`
 - `1000-1999/1732. Find the Highest Altitude.py`
 - `1000-1999/1752. Check if Array Is Sorted and Rotated.py`
+- `1000-1999/1791. Find Center of Star Graph.py`
 - `1000-1999/1807. Evaluate the Bracket Pairs of a String.py`
 - `1000-1999/1833. Maximum Ice Cream Bars.py`
 - `1000-1999/1840. Maximum Building Height.py`
